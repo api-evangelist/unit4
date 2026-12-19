@@ -66,25 +66,50 @@
 
 Unit4 provides cloud ERP software for service-centric organizations including professional services, public sector, education, and non-profits. Their REST APIs cover financials, HR, payroll, project management, procurement, inventory, and business planning through the ERPx platform, plus PEPPOL-based electronic document exchange via Unit4 Access Point.
 
-**Areas:** ERP · Cloud ERP · Finance · Human Resources · Payroll · Project Management · Procurement · Inventory · Business Planning · PEPPOL · E-Invoicing · Service Organizations
+**Areas:** ERP · Cloud ERP · Finance · Human Resources · Payroll · Project Management · Procurement · Inventory · Business Planning · Peppol · E-Invoicing · Service Organizations
 
 ## Unit4 on APIs.io
 
 Everything profiled for Unit4 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/unit4/](https://apis.io/providers/unit4/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (3)
 
 - [Unit4 ERPx REST API](https://apis.io/apis/unit4/unit4-erpx-rest-api/) — Comprehensive REST API for Unit4 ERPx cloud ERP platform covering time and expenses, personnel, payroll, procurement, project management, customers and…
 - [Unit4 Access Point REST API](https://apis.io/apis/unit4/unit4-access-point-rest-api/) — REST API for the Unit4 Access Point PEPPOL service enabling organizations to send and receive electronic business documents (invoices, orders) over the…
+- [Unit4 API](https://apis.io/apis/unit4/unit4-api/) — Unit4 API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-19); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (2)
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV1DocumentsIdResponse](https://apis.io/schemas/unit4/unit4-get-v1-documents-id-response/)
+- [GetV1DocumentsResponse](https://apis.io/schemas/unit4/unit4-get-v1-documents-response/)
+- [PatchV1CustomersCustomeridRequest](https://apis.io/schemas/unit4/unit4-patch-v1-customers-customerid-request/)
+- [PatchV1CustomersCustomeridResponse](https://apis.io/schemas/unit4/unit4-patch-v1-customers-customerid-response/)
+- [PostV1DocumentsRequest](https://apis.io/schemas/unit4/unit4-post-v1-documents-request/)
+- [PostV1DocumentsResponse](https://apis.io/schemas/unit4/unit4-post-v1-documents-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Unit4 Context](https://apis.io/jsonld/unit4/unit4-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Unit4 API Rules](https://apis.io/rules/unit4/unit4-rules/)
+
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
+- [Unit4 Authentication](https://apis.io/security/unit4/unit4-authentication/)
 - [Unit4 Domain Security](https://apis.io/security/unit4/unit4-domain-security/)
 - [Unit4 Vulnerability Disclosure](https://apis.io/security/unit4/unit4-vulnerability-disclosure/)
 
@@ -112,24 +137,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.unit4.com/)
 - [Documentation](https://develop.unit4rd.com/)
+- [Getting started](https://develop.unit4cloud.com/erpx/getting-started/)
 - [Pricing](https://www.unit4.com/contact-us)
 - [Blog](https://www.unit4.com/blog)
+- [Security](https://www.unit4.com/legal-agreements-compliance/unit4-vulnerability-disclosure-program)
+- [Trust centre](https://trust.unit4.com)
+- [Terms of service](https://community.unit4.com/site/terms)
 - [Status](https://statusgator.com/services/df/unit4-erp)
 
 ## API Evangelist rating
 
-**Kin Score 22.0** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 20.5** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 36.8 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 38.1 |
-| Access clarity | 15.8 |
+| Access clarity | 4.3 |
 
-**Agent readiness 5.0** — human-only
+**Agent readiness 4.9** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -152,6 +181,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.6** — Employment & Payroll
 
